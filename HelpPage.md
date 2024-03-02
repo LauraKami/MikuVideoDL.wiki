@@ -64,27 +64,40 @@ Yes, we will improve the graphic chart in the next version ;o)
 Why is useful : You can send any format of video to YouTube, they have the best converter of the world.
 But, big file is big time and big data consumption, if you use a mobile plan for the internet connection, it will be felt.
 
-* 30 seconds 4K Avi/Raw = 4000 MB (4 GB Giga-byte)
-* 30 seconds 4K Avi/UtVideo = 400 MB
-* 30 seconds 4K mp4 = 40 MB
+    * 30 seconds 4K Avi/Raw = 4000 MB (4 GB Giga-byte)
+    * 30 seconds 4K Avi/UtVideo = 400 MB
+    * 30 seconds 4K mp4 = 40 MB
 
 
-Offset from 0 for sound
-To restore the sound of a video. MikuMikuVideo has a bug, if you don't start in frame 0, it doesn't put sound on the output video.
-To remedy this, with the Sound/Wave button select the wav or mp4 file or even a video with the soundtrack in the right place (video starting in frame 0).
+* Offset from 0 for sound
+
+Why is useful : To restore the sound of a video. MikuMikuVideo has a bug, if you don't start in frame 0, it doesn't put sound on the output video.  
+To remedy this => with the Sound/Wave button select the wav or mp4 file or even a video with the soundtrack in the right place (video starting in frame 0).
+
 Indicate in offset the frame number where the main animation video begins.
+
 When generating the mp4 video, the two elements will be assembled (video from the first and sound from the second) at the correct frame number.
+
 To start MP4 conversion, select to MP4 and click on the button, at the end the mp4 video is visualized in MikuVideo and you can inspect it.
+
 The name is that of the AVI video with the extension which is changed to .mp4
-Convert to MikuMikuDance
-To use a video dropped from the sky for example by YtDL or YoutubeDowoader (installed by MikuInstaller), you must convert the mp4, AV1, Mkd, (all) format to an old format compatible with DirectX9 / MikuMikuDance, this is msvideo. This old codec is not efficient and we can clearly see the compression mosaic, so it is interesting to always take a high definition HD video 1024p or more before converting it to AVI.
-Convert for background and screen
-Select the video using the first AVI Video button (opens any format)
-Defines the start and end by Start/Stop
-Select to AVI for Background/Screen
-Wait, the conversion is slow, at the end the video opens in MikuVideo
-Load it into MikuMikuDance/BackGround/Load BackGroundVideo and adjust the mode (Screen capture OFF generally)
-Convert for wave sound track
+
+## Convert to MikuMikuDance for background or screen
+
+Why is useful : To use a video dropped from the sky for example by YtDL or YoutubeDowoader (installed by MikuInstaller), you must convert the mp4, AV1, Mkd, (all) format to an old format compatible with DirectX9 / MikuMikuDance, this is msvideo.
+
+This old codec is not efficient and we can clearly see the compression mosaic, so it is interesting to always take a high definition HD video 1024p or more before converting it to AVI.
+
+    * Select the video using the first AVI Video button (opens any format)
+    * Defines the start and end by Start/Stop
+    * Select Convert to AVI for Background/Screen and click Convert
+    * Wait, the conversion is slow, at the end the video opens in MikuVideo
+    * Load it into MikuMikuDance/BackGround/Load BackGround Video and adjust the mode (Screen capture OFF generally)
+
+## Convert for wave sound track
+
 Same, except that the video is converted into a wav file @ 44100Hz (the format and frequency imposed by MikuMikuDance, otherwise there is a sound shift in the long run).
-Convert to mp3
+
+## Convert to mp3
+
 Ditto, to listen to it on your mp3 player to get the music in your head and repeat the choreography ;o)
