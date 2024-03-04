@@ -51,30 +51,27 @@ Show the number of frames (@30Fps) and duration Minutes:Seconds.Hundredth of a s
 * Command in the visualization window (click once in the window to put the focus in it (this will be improved in the next version).
 
     * Mouse Wheel without key => Zoom + or -
-    * Click + Drag = moving the viewing area
-    * Shift + Mouse Wheel = frame by frame movement
+    * Click + Drag = pan = moving the viewing area
+    * Shift + Mouse Wheel = switch in frame by frame mode, increment/decrement frame position
 
     * also with the keyboard
     * [<-] [->] = Frame by frame movement
-    * same + Shift = Move 100 frames
-    * arrow up and down = volume adjustment
-    * Shift + freche = Zoom
-    * Space = pause/play
+    * [^] [v] up/down = Move 30 frames, 1 second
+    * SHIFT + arrow keys = Zoom
+    * SPACE = toggle pause/play
 
-## Convert from MikuMikuDance, an AVI/Raw or AVI/UtVideo to mp4 format and codec.
+# Convert from MikuMikuDance to mp4.
 
 ![MikuVideo Gui convert ](https://github.com/LauraKami/MikuVideoDL/blob/main/wiki/gui_convert.PNG)
 
-
 Why is useful : You can send any format of video to YouTube, they have the best converter of the world.
-But, big file is big time and big data consumption, if you use a mobile plan for the internet connection, it will be felt.
+But, big file is big time and big data consumption, if you use a mobile plan for the internet connection, it's going to cost you an arm and a leg.
 
     * 30 seconds 4K Avi/Raw = 4000 MB (4 GB Giga-byte)
     * 30 seconds 4K Avi/UtVideo = 400 MB
     * 30 seconds 4K mp4 = 40 MB
 
-
-* Offset from 0 for sound
+## Convert to mp4 with an Offset from frame 0 for sound
 
 ![MikuVideo Gui sound ](https://github.com/LauraKami/MikuVideoDL/blob/main/wiki/gui_sound.PNG)
 
@@ -90,25 +87,22 @@ To start MP4 conversion, select to MP4 and click on the button, at the end the m
 
 The name is that of the AVI video with the extension, which is changed to .mp4
 
-## Convert to MikuMikuDance for background or screen
-
-![MikuVideo Gui convert ](https://github.com/LauraKami/MikuVideoDL/blob/main/wiki/gui_convert.PNG)
-
+# Convert to MikuMikuDance for background or screen
 
 Why is useful : To use a video dropped from the sky for example by YtDL or Youtube Downloader (installed by MikuInstaller), you must convert the mp4, AV1, Mkd, (all) format to an old format compatible with MikuMikuDance.
 
 This old codec is not efficient and we can clearly see the compression mosaic, so it is interesting to always take a high definition HD video 1024p or more before converting it to AVI.
 
-    * Select the video using the first AVI Video button (opens any format)
+    * Select the video using the [Video AVI] button (opens any format)
     * Defines the start and end by Start/Stop
-    * Select Convert to AVI for Background/Screen and click Convert
+    * Select Convert to AVI for Background/Screen and click [Convert]
     * Wait, the conversion is slow, at the end the video opens in MikuVideo
-    * Load it into MikuMikuDance/BackGround/Load BackGround Video and adjust the mode (Screen capture OFF generally)
+    * Load it into MikuMikuDance / Background / Load Background Video and adjust the mode (Screen capture OFF generally)
 
-## Convert for wave sound track
+## Convert to a .wav format for Sound Track
 
 Same, except that the video is converted into a wav file @ 44100Hz (the format and frequency imposed by MikuMikuDance, otherwise there is a sound shift in the long run).
 
-## Convert to mp3
+## Convert the sound track to mp3
 
-Ditto, to listen to it on your mp3 player to get the music in your head and repeat the choreography ;o)
+Ditto, to listen to it on your mp3 player (phone ;o) to get the music in your head and repeat the choreography ;o)
