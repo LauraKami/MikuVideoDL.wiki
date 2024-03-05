@@ -102,7 +102,24 @@ This old codec is not efficient and we can clearly see the compression mosaic, s
     * Defines the start and end by Start/Stop
     * Select Convert to AVI for Background/Screen and click [Convert]
     * Wait, the conversion is slow, at the end the video opens in MikuVideo
-    * Load it into MikuMikuDance / Background / Load Background Video and adjust the mode (Screen capture OFF generally)
+
+## Use the video in MikuMikuDance
+
+![MikuVideo Help MMD menu ](https://github.com/LauraKami/MikuVideoDL/blob/main/wiki/gui_mmd_background.PNG)
+
+    * Load it into MikuMikuDance > Background > Load Background Video, select the converted AVI file.
+
+    ### For screen display usage.
+    * Disable "Show Background AVI File (A)"
+    * Select "Screen capture ON - ON Mode 03 (B)"
+
+    ### For background display usage ( for Motion Trace ).
+    * Enable "Show Background AVI File (A)"
+    * Select "Screen capture OFF (V)"
+    * SHIFT + Drag on Zoom icon on top right => Zoom + / - the video
+    * SHIFT + Drag on Move icon on top right => Pan the video
+![MikuVideo Help MMD zoom pan ](https://github.com/LauraKami/MikuVideoDL/blob/main/wiki/gui_mmd_buttons.PNG)
+
 
 ## Convert to a .wav format for Sound Track
 
