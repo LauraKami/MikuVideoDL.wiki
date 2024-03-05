@@ -120,7 +120,7 @@ This old codec is not efficient and we can clearly see the compression mosaic, s
     * Select "Screen capture OFF (V)"
     * SHIFT + Drag on Zoom icon on top right => Zoom + / - the video
     * SHIFT + Drag on Move icon on top right => Pan the video
-![MikuVideo Help MMD zoom pan ](https://github.com/LauraKami/MikuVideoDL/blob/main/wiki/gui_mmd_buttons.png)
+![MikuVideo Help MMD zoom pan ](https://github.com/LauraKami/MikuVideoDL/blob/main/wiki/gui_mmd_buttons.png | width=200 )
 
 
 ## Convert to a .wav format for Sound Track
