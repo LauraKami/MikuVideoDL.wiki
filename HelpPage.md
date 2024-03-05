@@ -1,4 +1,4 @@
-MikuVideo is a simple tool for beginners in MikuMikuDance, it allows you to inspect videos by zooming and moving frame by frame, convert videos to quickly send them to social networks and convert videos to a format compatible with the displayed in the background or on a screen of MikuMikuDance.
+MikuVideo is a simple tool for beginners in MikuMikuDance, it allows you to inspect videos by zooming and moving frame by frame, convert videos to quickly send them to social networks and convert videos to a format compatible with MikuMikuDance for background and screen.
 
 # Inspect Video
 
@@ -49,10 +49,15 @@ Show the number of frames (@30Fps) and duration Minutes:Seconds.Hundredth of a s
     * Mouse wheel on this area: zoom change
 
 * Command in the visualization window (click once in the window to put the focus in it (this will be improved in the next version).
+    * [F] key = Toggle between Full screen / windows
 
-    * Mouse Wheel without key => Zoom + or -
+    * Mouse Wheel => switch in frame by frame mode, increment/decrement frame position
+    * SHIFT + Mouse Wheel => Zoom + or -
     * Click + Drag = pan = moving the viewing area
-    * Shift + Mouse Wheel = switch in frame by frame mode, increment/decrement frame position
+
+    * if you don't have wheel ...
+    * SHIFT + Click + Drag = zoom + / -
+    * CTRL + Click + Drag = switch in frame by frame mode, increment/decrement frame position
 
     * also with the keyboard
     * [<-] [->] = Frame by frame movement
