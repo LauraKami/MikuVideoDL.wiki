@@ -120,7 +120,7 @@ This old codec is not efficient and we can clearly see the compression mosaic, s
     * Select "Screen capture OFF (V)"
     * SHIFT + Drag on Zoom icon on top right => Zoom + / - the video
     * SHIFT + Drag on Move icon on top right => Pan the video
-![MikuVideo Help MMD zoom pan ](https://github.com/LauraKami/MikuVideoDL/blob/main/wiki/gui_mmd_buttons.png | width=200 )
+![MikuVideo Help MMD zoom pan ](https://github.com/LauraKami/MikuVideoDL/blob/main/wiki/gui_mmd_buttons.png)
 
 
 ## Convert to a .wav format for Sound Track
@@ -130,3 +130,5 @@ Same, except that the video is converted into a wav file @ 44100Hz (the format a
 ## Convert the sound track to mp3
 
 Ditto, to listen to it on your mp3 player (phone ;o) to get the music in your head and repeat the choreography ;o)
+
+## Have fun with MikuMikuDance & MikuVideo 
