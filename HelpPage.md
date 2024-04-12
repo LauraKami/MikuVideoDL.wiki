@@ -129,6 +129,8 @@ Same, except that the video is converted into a wav file @ 44100Hz (the format a
 
 ## Convert the sound track to mp3
 
+Oups, not ready, for next version ;o)
+
 Ditto, to listen to it on your mp3 player (phone ;o) to get the music in your head and repeat the choreography ;o)
 
 ## Have fun with MikuMikuDance & MikuVideo 
