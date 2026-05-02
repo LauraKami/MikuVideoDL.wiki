@@ -30,7 +30,7 @@ Show the number of frames (@30Fps) and duration Minutes:Seconds.Hundredth of a s
 * Reading mode, one click on these buttons =>
 
     * <- reverse, reading towards the beginning (an ordeal for the program and the ears)
-    * || break
+    * || pause
     * -> forward normal direction for a video
 
 * Display of current position
@@ -64,6 +64,8 @@ Show the number of frames (@30Fps) and duration Minutes:Seconds.Hundredth of a s
     * [^] [v] up/down = Move 30 frames, 1 second
     * SHIFT + arrow keys = Zoom
     * SPACE = toggle pause/play
+    * 'T'  for Take snapshot, image in png format stored in Snapshot directory same level than main video.
+
 
 # Convert from MikuMikuDance to mp4.
 
