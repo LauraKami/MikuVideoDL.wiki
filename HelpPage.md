@@ -64,7 +64,7 @@ Show the number of frames (@30Fps) and duration Minutes:Seconds.Hundredth of a s
     * [^] [v] up/down = Move 30 frames, 1 second
     * SHIFT + arrow keys = Zoom
     * SPACE = toggle pause/play
-    * 'T'  for Take snapshot, image in png format stored in Snapshot directory same level than main video.
+    * CTRL + 'T'  for Take snapshot, image in png format stored in Snapshot directory same level than main video.
 
 
 # Convert from MikuMikuDance to mp4.
